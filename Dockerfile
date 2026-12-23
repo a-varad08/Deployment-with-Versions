@@ -1,2 +1,2 @@
-FROM docker.io/ubuntu
-RUN echo "hellooo" 
+FROM alpine:latest
+CMD ["echo", "Hello Varad Akhade!"]
